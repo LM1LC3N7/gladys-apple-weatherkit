@@ -122,3 +122,5 @@ on the configuration screen and here.
 ## Limits
 
 No minute-by-minute forecast, no radar image, no air quality. Apache-2.0 license.
+
+Apple WeatherKit and its logo are trademarks of Apple Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Apple Inc.

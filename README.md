@@ -42,3 +42,5 @@ Code layout and rules: [CLAUDE.md](CLAUDE.md). Changes: [CHANGELOG.md](CHANGELOG
 
 Apache-2.0 (see `LICENSE`). The token and request shape follow the MIT-licensed
 [python-weatherkit](https://github.com/tjhorner/python-weatherkit): see `THIRD_PARTY_NOTICES.md`.
+
+Apple WeatherKit and its logo are trademarks of Apple Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Apple Inc.

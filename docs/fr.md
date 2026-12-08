@@ -126,3 +126,5 @@ le lien est dans l'écran de configuration et ici.
 ## Limites
 
 Pas de prévision minute par minute, pas d'image radar, pas de qualité de l'air. Licence Apache-2.0.
+
+Apple WeatherKit et son logo sont des marques de Apple Inc. Cette intégration est non officielle, sans lien avec Apple Inc ni approuvée par Apple Inc.

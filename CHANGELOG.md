@@ -6,6 +6,10 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Apple WeatherKit (no logo on the cover)
+
 ## [0.1.3] - 2026-12-02
 
 ### Security

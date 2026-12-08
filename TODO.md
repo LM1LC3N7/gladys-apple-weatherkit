@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html bars the Apple logo and Apple-owned logos without a written license; trademark notice kept
 - Version 0.1.0 set by hand (package.json, lock, manifest, `docker_image`).
 - SDK `^0.16.0` (latest on npm on 2026-11-11). Manifest: `gladys_version`
   `>=5.1.0`, category `environment` only, no `keywords`/`countries` (the store
